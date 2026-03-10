@@ -1,0 +1,7 @@
+streamlit
+plotly>=5.20.0
+pandas>=2.0.0
+pyarrow>=14.0.0
+pillow>=10.0.0
+numpy>=1.24.0
+altair==4.2.2
