@@ -140,4 +140,4 @@ No extra dependencies beyond numpy and pandas. All 11 tests are self-contained.
 
 ---
 
-*Repo: `github.com/[your-repo]` · Hosted: `[your-streamlit-url]`*
+*Repo: `https://github.com/SobhanDash/map-intel-lila-black/` · Hosted: `https://map-intel-lilablack.streamlit.app/`*
